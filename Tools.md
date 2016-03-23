@@ -1,8 +1,16 @@
 ##Front-End  
-Front-end tools here  
+* AngularJS  
+* Bootstrap
 
 ##Back-End
-Back-end tools here  
+* Apiary
+* Flask
+* Zillow API(?)
 
 ##Embedding-Media Services  
-Embedding-Media services here  
+* Yelp
+
+##Collaboration
+* Slack
+* GitHub
+* Trello
