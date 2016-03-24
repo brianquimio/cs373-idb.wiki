@@ -59,14 +59,14 @@ Our final class, Friendly Neighborhoods, helps users find the right district of 
 
 http://www.virtual-address.space/api/FriendlyNeighborhood=1394
 
-{
-                "Neighborhoods": "Castro",
-                "nID": 1394,
-                "City": "San Fransisco",
-                "StateID": "CA",
-                "Property Type": "All Properties",
-                "Num Properties": 1,
-                "Avg Listing": 849000,
-                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
-                    }
+    {
+                    "Neighborhoods": "Castro",
+                    "nID": 1394,
+                    "City": "San Fransisco",
+                    "StateID": "CA",
+                    "Property Type": "All Properties",
+                    "Num Properties": 1,
+                    "Avg Listing": 849000,
+                    "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                       }
 
