@@ -1,17 +1,17 @@
 ##Front-End  
-* AngularJS  
-* Bootstrap
+* **AngularJS**: A JavaScript framework that extends HTML attributes with directives, and binds data to HTML with expressions.
+* **Bootstrap**: A sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development. It is the most popular HTML, CSS, and JavaScript framework for developing a responsive web site.  
 
 ##Back-End
-* Apiary
-* Flask
-* Trulia API
+* **Apiary**: A powerful framework that provides the ability to write your own API. The ease of Markdown combined with the power of automated mock servers, tesst, validations, proxie, and code samples in your language bindings. You can share it with your group and let them use the mock API to take your API for a spin without writing any lines of code. 
+* **Flask**: A lightweight Python web framework based on the Werkzeug toolkit and the Jinja2 template engine.
+* **[Trulia API](https://developer.trulia.com)**: Trulia is a real estate search engine that provides buyer with information about hoes for sale, real estate trends, and local market information. The Trulia API allows you to add data about regional real estate listings and Trulia search trends to your application. 
 
 ##Embedding-Media Services  
-* Google Maps
-* Yelp
+* **Google Maps**: A desktop web mapping service. Embedded maps are an easy way to view the geolocation of a region a user has selected.
+* **Yelp**: Publishes reviews about local businesses. Embedded Yelp reviews are an easy way to view the top local businesses of a region a user has selected. 
 
 ##Collaboration
-* Slack
-* GitHub
-* Trello
+* **Slack**: Brings all your communication together in one place. It's real-time messaging, archiving, and search for modern teams. Slack integration lets you connect with all your tools (e.g. GitHub and Trello) to avoid constant switching between apps, increasing overall team productivity. 
+* **GitHub**: A web-based Git repository hosting service. It offers all of the the distributed revision control and source control management functionality of Git as well as other features like bug tracking, feature requests, task management, and wikis. 
+* **Trello**: A web-based project management application. A Trello board is a list of lists, filled with cards, used by you and your team. It increases the overall velocity of development by providing the big picture all the way down to the small details.
