@@ -26,12 +26,23 @@ We switched into our project directory and ran
 
  This command loads all of the files in our project directory into carina to allow our web application to run. We use further docker compose commands to initialize the database, although in this iteration of the project we are using static addresses to source the data and not our own database. To run the application locally on our machine we need to get an IP address from docker to use on a local browser. 
 
-    $ docker-machine ip 0.0.0.0.5000
+    $ docker-machine ip 0.0.0.0
 
-will set up our page with an ip address at 0.0.0.0 with a port of 5000.
+will set up our page with an ip address at 0.0.0.0.
 
-We copy this ip address and it displays our page if setup was completed properly. 
+We run this ip address and it displays our page if setup was completed properly. 
 
-** Deploying The Webpage **
+**Deploying The Webpage**
 
-Once Virtual Address Space runs locally, we use Carina to deploy it across the world wide web. We built a few application images and pushed them to Docker Hub. 
+Once Virtual Address Space runs locally, we use Carina to deploy it across the world wide web. We built a few application images and pushed them to Docker Hub. We use declare images to do this, and include all folders we want in the image.
+
+    $declare -a images=(lb app db)
+
+After another docker compose, we are ready to view the application. We simply need to run docker port and specify a port number and Virtual Address Space is ready to go! 
+
+    $docker port vas_lb 5000
+
+**Editing the Working Application**
+
+After successfully getting our site running on Carina, changing it is a breeze. Simply rebuild the images, push them, and run docker-compose for any changes.
+
