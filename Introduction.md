@@ -5,8 +5,8 @@ Our web app is intuitive, fun to use, and it is all available at the end of your
 
 ##Use Cases
 1. A user in Texas gets a job offers in three cities - Seattle, Portland, and San Francisco. The job in San Francisco offers 10k more annually, but the user knows the cost of living is higher and is unsure if the move to California will actually make them more money. The user wants to figure out their housing situation and before moving his family halfway across the country.
-    * Ex: The User compares the average listing price for a three bedroom house in San Francisco, Seattle, and Portland. He sees that a house would cost almost twice as much in San Francisco compared to Portland, and after factoring in our (yet to be implemented) Tax Rate calculator he decides that moving to Oregon would be the better option for him. 
-2. User is moving and wants to find a low-cost area to move to 
-    * Ex: User is moving to Austin and wants to find a relatively cheap neighborhood to live in.  
+    * Ex: The User compares the average listing price for a three bedroom house in San Francisco, Seattle, and Portland. They see that a house would cost almost twice as much in San Francisco compared to Portland, and after factoring in our (yet to be implemented) Tax Rate calculator they decides that moving to Oregon would be the better option. 
+2. Another user in Iowa has accepted a job offer in Austin and wants to decide which Friendly Neighborhood they will call home. Their job is in the heart of downtown and don't want to commute very far. They have heard good things about Hyde Park, South Austin, and a few other neighborhoods but don't want to blow their whole paycheck on rent.
+    * Ex: The user goes to Virtual Address Space and compares housing for Downtown, Hyde Park, West Campus, South Austin, and Riverside. They see that a downtown apartment is out of their price range and that there is not enough fun things to do in Riverside (using our unimplemented things to do in neighborhood feature). They finally settle on a Hyde Park as a neighborhood, because the price is comparable to South Austin but the commute is closer. 
 3. User wants to compare a sales offer on a property to the average cost of properties in the same neighborhood.
     * Ex: User gets a quote on a property and wants to see if it is a fair price.
