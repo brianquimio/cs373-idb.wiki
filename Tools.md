@@ -5,7 +5,7 @@
 ##Back-End
 * Apiary
 * Flask
-* Zillow API(?)
+* Trulia API
 
 ##Embedding-Media Services  
 * Yelp
