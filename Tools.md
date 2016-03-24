@@ -1,6 +1,6 @@
 ##Front-End  
-* **AngularJS**: A JavaScript framework that extends HTML attributes with directives, and binds data to HTML with expressions.
-* **Bootstrap**: A sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development. It is the most popular HTML, CSS, and JavaScript framework for developing a responsive web site.  
+* **AngularJS**: A JavaScript framework that extends HTML attributes with directives, and binds data to HTML with expressions. Angular injects data into directives via scopes (an object which contains data for various controls).   
+* **Bootstrap**: A sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development. It is the most popular HTML, CSS, and JavaScript framework for developing a responsive web site. Boostrap's CSS includes global CSS settings, fundamental HTML elements styled and enhanced with extensible classes, and an advanced grid system. It provides over a dozen reusable components built to provide iconography, dropdowns, input groups, navigation, alerts, etc. These components can be brought to life with over a dozen custom jQuery plugins, able to use purely through the JavaScript API. 
 
 ##Back-End
 * **Apiary**: A powerful framework that provides the ability to write your own API. The ease of Markdown combined with the power of automated mock servers, tesst, validations, proxie, and code samples in your language bindings. You can share it with your group and let them use the mock API to take your API for a spin without writing any lines of code. For this iteration of the project our API data is only covers data for the pages on our site, but in the next round we will be implementing it to support any call to our database.
