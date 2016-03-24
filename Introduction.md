@@ -1,7 +1,7 @@
 ##Problem 
 There are many real estate websites on the internet that provide users with clusters upon clusters of data that only really serves as advertisement. This can leave users with an excessive amount of redundant information to comb through before they can find what they are actually looking for. Virtual Address Space solves this problem by providing users with important and objective information about real estate properties that is easy to find. 
 
-Our web app is intuitive, fun to use, and it is all available at the end of your finger tips. Our models provide the location, number of properties, the property type, and the average listing price at a state, city, or neighborhood level. This can allow users to easily find a home they are pleased with financially. (128 words)
+Our web app is intuitive, fun to use, and it is all available at the end of your finger tips. Our models provide the location, number of properties, the property type, and the average listing price at a state, city, or neighborhood level. This can allow users to easily find a home they are pleased with financially.
 
 ##Use Cases
 1. User wants to compare the real estate markets of different areas
