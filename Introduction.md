@@ -1,5 +1,5 @@
 ##Problem
-With a job offer located in a different city, student graduates are given the difficult task of choosing a place to live. There are many factors to consider when deciding where to live. Such factors include cost of living, walk score, and nearby stores. 
+With a job offer located in a different city and occasionally a different state, student graduates are often given the difficult task of choosing a place to live. There are many factors to consider when deciding where to live. Such factors include cost of living, walk score, and nearby stores. 
 
 
 ##Use Cases
