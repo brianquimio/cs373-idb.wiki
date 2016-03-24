@@ -23,7 +23,8 @@ Every state has a number of cities, using our service a user will be able to to 
 
 In our sample situation, a user wants to compare housing in San Francisco to housing in Seattle then two calls would be made to our sever. Below are two sample outputs. 
 
-http://www.virtual-address.space/api/State=CA/City=San Francisco
+http://www.virtual-address.space/api/State=CA/City=SanFrancisco
+
 http://www.virtual-address.space/api/State=WA/City=Seattle
 
                 "San Francisco": {
@@ -34,6 +35,8 @@ http://www.virtual-address.space/api/State=WA/City=Seattle
                 "Avg Listing": 1669854,
                 "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getCityStats&city=San%20Francisco&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
                     }
+
+
 
 
                 "Seattle": {
