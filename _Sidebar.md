@@ -2,7 +2,7 @@
 2. [Introduction](https://github.com/brianquimio/cs373-idb/wiki/Introduction)
     * [Problem](https://github.com/brianquimio/cs373-idb/wiki/Introduction#problem)
     * [Use Cases](https://github.com/brianquimio/cs373-idb/wiki/Introduction#use-cases)
-3. [Design](https://github.com/brianquimio/cs373-idb/wiki/Design)
+3. [API Design](https://github.com/brianquimio/cs373-idb/wiki/API-Design)
 4. [Tools](https://github.com/brianquimio/cs373-idb/wiki/Tools)
     * [Front-End](https://github.com/brianquimio/cs373-idb/wiki/Tools#front-end)
     * [Back-End](https://github.com/brianquimio/cs373-idb/wiki/Tools#back-end)
