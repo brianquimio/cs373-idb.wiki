@@ -6,4 +6,13 @@ We used the API Blueprint on APIary to create our API.
 
 The User can request information about a single state, multiple states, or all states. 
 
-With
+A sample call to http://www.virtual-address.space/api/state=CA will produce the following output. 
+
+    {
+                "State": "California",
+                "Stateid": "CA",
+                "Property Type": "All Properties",
+                "Num Properties": 36309,
+                "Avg Listing": 759071,
+                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                    }
