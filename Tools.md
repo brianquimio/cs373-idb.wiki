@@ -3,9 +3,9 @@
 * **Bootstrap**: A sleek, intuitive, and powerful mobile first front-end framework for faster and easier web development. It is the most popular HTML, CSS, and JavaScript framework for developing a responsive web site.  
 
 ##Back-End
-* **Apiary**: A powerful framework that provides the ability to write your own API. The ease of Markdown combined with the power of automated mock servers, tesst, validations, proxie, and code samples in your language bindings. You can share it with your group and let them use the mock API to take your API for a spin without writing any lines of code. 
-* **Flask**: A lightweight Python web framework based on the Werkzeug toolkit and the Jinja2 template engine.
-* **[Trulia API](https://developer.trulia.com)**: Trulia is a real estate search engine that provides buyer with information about hoes for sale, real estate trends, and local market information. The Trulia API allows you to add data about regional real estate listings and Trulia search trends to your application. 
+* **Apiary**: A powerful framework that provides the ability to write your own API. The ease of Markdown combined with the power of automated mock servers, tesst, validations, proxie, and code samples in your language bindings. You can share it with your group and let them use the mock API to take your API for a spin without writing any lines of code. For this iteration of the project our API data is only covers data for the pages on our site, but in the next round we will be implementing it to support any call to our database.
+* **Flask**: A lightweight Python web framework based on the Werkzeug toolkit and the Jinja2 template engine. Flask is an excellent framework because it is highly flexible and simple, unlike a framework like Django which is much more structured and has a higher learning curve.
+* **[Trulia API](https://developer.trulia.com)**: Trulia is a real estate search engine that provides buyer with information about hoes for sale, real estate trends, and local market information. The Trulia API allows you to add data about regional real estate listings and Trulia search trends to your application. From Trulia's API we are pulling our data about the number of house listings and their prices on a state, city, and friendly neighborhood level. 
 
 ##Embedding-Media Services  
 * **Google Maps**: A desktop web mapping service. Embedded maps are an easy way to view the geolocation of a region a user has selected.
