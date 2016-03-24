@@ -8,6 +8,7 @@
 * Trulia API
 
 ##Embedding-Media Services  
+* Google Maps
 * Yelp
 
 ##Collaboration
