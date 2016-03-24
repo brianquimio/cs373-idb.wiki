@@ -1,8 +1,8 @@
-##Problem
-With a job offer located in a different city and occasionally a different state, student graduates are often given the difficult task of choosing a place to live. There are many factors to consider when deciding where to live. Such factors include cost of living, walk score, and nearby stores. 
-
+##Problem 
+Many real estate websites provide a cluster of data that can give users a hard time with locating information. Virtual Address Space solves this problem by providing users basic information about real estate properties that's easy to find. Our models provide the location, number of properties, the property type, and the average listing price at a state, city, or neighborhood level. This allows users to find a home they are pleased with financially. (73 words)
 
 ##Use Cases
-1. Given a job offer in a certain city, Virtual Address Space helps users find the right neighborhood for them  
-    * Example Scenario: Bob is graduating from UT this May and has a job offer in San Francisco starting in July. Bob wants to find the right neighborhood for him, with low cost of living being his top priority. Virtual Address Space allows Bob to find neighborhoods in Seattle with low cost of living that he can compare.      
-2. Gives users useful information at a state-to-state, city-to-city, and neighborhood-to-neighborhood level. 
+1. User wants to compare the real estate markets of different areas
+    * Ex: User compares the average listing price's between Austin, TX and Seattle, WA.   
+2. User is moving and wants to find a low-cost area to move to 
+    * Ex: User is moving to Austin and wants to find a relatively cheap neighborhood to live in.  
