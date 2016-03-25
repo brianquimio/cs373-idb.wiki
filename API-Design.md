@@ -1,10 +1,10 @@
-**RESTful API**
+##RESTful API
 
 Our RESTful API currently returns data for the static pages on our site. These pages come in three classes: State, City, and Friendly Neighborhood. The purpose of our site is to help newly hired young professionals choose their career destination city. As the API currently stands it retrieves static information highlighted below - and as we proceed with our development it will retrieve the dynamic information from our database. 
 
 We used the API Blueprint on APIary to create our API. All requests use http GET
 
-**State Information**
+##State Information
 
 /state
 
@@ -25,7 +25,7 @@ A sample single state call to http://www.virtual-address.space/api/state=CA will
 
 Other calls to virtual-address.space/api/state= with differing parameters for the primary key, state_id, will produce differing output. 
 
-**City Information**
+##City Information
 
 /City
 
@@ -65,7 +65,7 @@ http://www.virtual-address.space/api/State=WA/City=Seattle
 Other calls to virtual-address.space/api/state= with differing parameters for the primary key, city, and the foreign key, state_id, will produce differing output. 
 
 
-**Friendly Neighborhood Information**
+##Friendly Neighborhood Information
 
 /FriendlyNeighborhood
 
