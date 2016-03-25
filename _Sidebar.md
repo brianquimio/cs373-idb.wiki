@@ -5,7 +5,7 @@
 3. [API Design](https://github.com/brianquimio/cs373-idb/wiki/API-Design)
     * [States](https://github.com/brianquimio/cs373-idb/wiki/API-Design#states)
     * [Cities](https://github.com/brianquimio/cs373-idb/wiki/API-Design#cities)
-    * [Friendly-Neighborhoods](https://github.com/brianquimio/cs373-idb/wiki/API-Design#Friendly-Neighborhoods)
+    * [Friendly-Neighborhoods](https://github.com/brianquimio/cs373-idb/wiki/API-Design#friendly-neighborhoods)
 4. [Tools](https://github.com/brianquimio/cs373-idb/wiki/Tools)
     * [Front-End](https://github.com/brianquimio/cs373-idb/wiki/Tools#front-end)
     * [Back-End](https://github.com/brianquimio/cs373-idb/wiki/Tools#back-end)
