@@ -1,4 +1,5 @@
 1. [Home](https://github.com/brianquimio/cs373-idb/wiki)
+    * [Group Members] (https://github.com/biranquimio/cs373-idb/wiki/Home#group-members
 2. [Introduction](https://github.com/brianquimio/cs373-idb/wiki/Introduction)
     * [Problem](https://github.com/brianquimio/cs373-idb/wiki/Introduction#problem)
     * [Use Cases](https://github.com/brianquimio/cs373-idb/wiki/Introduction#use-cases)
