@@ -2,7 +2,7 @@ How do you set up the Rackspace server?
 
 ##Setting Up Carina
 
-We deployed Virtual Address Space via a Rackspace Carina container using Docker. The first step was to create a Carina cluster to host our application. Our cluster is named vas_custer. Then we connected to the cluster via docker. To do this we ran the following commands in terminal. 
+We deployed Virtual Address Space via a Rackspace Carina container using Docker. Our first step was to create a Carina cluster to host our application. Our cluster is named vas_custer. After creating our cluster we connected to it via docker. To do this we ran the following commands in terminal. 
 
     cd Downloads/vas_cluster
     $ mkdir -p $HOME/bin
@@ -30,7 +30,7 @@ We switched into our project directory and ran
 
     $ docker-compose up
 
- This command loads all of the files in our project directory into carina to allow our web application to run. We use further docker compose commands to initialize the database, although in this iteration of the project we are using static addresses to source the data and not our own database. To run the application locally on our machine we need to get an IP address from docker to use on a local browser. 
+ This command loads all of the files in our project directory into carina to allow our web application to run. We used further docker compose commands to initialize the database, although in this iteration of the project we are using static addresses to source the data and not our own database. To run the application locally on our machine we need to get an IP address from docker to use on a local browser. 
 
     $ docker-machine ip 0.0.0.0
 
