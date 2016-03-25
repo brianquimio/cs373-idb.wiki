@@ -4,7 +4,7 @@ Our RESTful API currently returns data for the static pages on our site. These p
 
 We used the API Blueprint on APIary to create our API. All requests use http GET
 
-##State Information
+##State
 
 /state
 
@@ -25,7 +25,7 @@ A sample single state call to http://www.virtual-address.space/api/state=CA will
 
 Other calls to virtual-address.space/api/state= with differing parameters for the primary key, state_id, will produce differing output. 
 
-##City Information
+##City
 
 /City
 
@@ -65,7 +65,7 @@ http://www.virtual-address.space/api/State=WA/City=Seattle
 Other calls to virtual-address.space/api/state= with differing parameters for the primary key, city, and the foreign key, state_id, will produce differing output. 
 
 
-##Friendly Neighborhood Information
+##Friendly Neighborhood
 
 /FriendlyNeighborhood
 
