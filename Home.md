@@ -10,7 +10,7 @@ ENTER URL HERE
 3. **Stephen Perl** // [GitHub](https://github.com/shperl)  
     *Stephen Perl is a senior studying Computer Science at UT Austin. He works at EA as a data analyst and is our team leader for the first project round, using skills he learned at work to keep us organized. He just got a puppy, word on Slack is the puppy is very cute.  
 4. **Steven Zhu** // [GitHub](https://github.com/stevenzhu94)  
-    * Steven Zhu is a junior studying Computer Science at UT Austin. He is a member of 
-5. **Keith Gibson** // [GitHub](https://github.com/kdbgbsn)
-    Keither Gibson is coming back to school for his second degree in Computer Science. His areas of expertise are (insert areas of expertise). When he's not studying he enjoys riding around on his motorcycle with his wife. 
+    * Steven Zhu is a junior studying Computer Science at UT Austin. For this project I'm on the back-end team. Outside of school I enjoy reading, drawing, and weightlifting. 
+5. **Keith Gibson** // [GitHub](https://github.com/kdbgbsn)  
+    * Keith Gibson is coming back to school for his second degree in Computer Science. His areas of expertise are (insert areas of expertise). When he's not studying he enjoys riding around on his motorcycle with his wife. 
  
