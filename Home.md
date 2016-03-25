@@ -11,6 +11,6 @@ www.virtual-address.space
     * Stephen Perl is a senior studying Computer Science at UT Austin, with an Advertising major under his belt. He works at EA as a data analyst and is our team leader for the first phase of the project, using skills he learned at work to keep us organized. He is also on the back end team, specializing in UML and docker. He just got a puppy, word on Slack is the puppy is very cute.   
 4. **Steven Zhu** // [GitHub](https://github.com/stevenzhu94)  
     * Steven Zhu is a junior studying Computer Science at UT Austin. His computer science interests include object oriented programming and operating systems. For this project he's on the back-end team. Outside of school he enjoys reading, drawing, and weightlifting. 
-5. **Keith Gibson** // [GitHub](https://github.com/kdbgbsn)  
+5. **Keith Gibson** // [GitHub](https://github.com/kdgbsn)  
     * Keith Gibson is coming back to school for his second degree in Computer Science. His first degree is in Anthropology. He's on the front-end team for this project. Good at working under pressure. When he's not studying he enjoys riding around on his motorcycle with his wife. 
  
