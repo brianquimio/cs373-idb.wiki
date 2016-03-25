@@ -1,10 +1,16 @@
-Our RESTful API currently returns data for the static pages on our site. These pages come in three classes: State, City, and Friendly Neighborhood. The purpose of our site is to help newly hired young professionals choose their career destination city. As the API currently stands it retrieves static information highlighted below - and as we proceed with our development it will retrieve the dynamic information.
+**RESTful API**
+
+Our RESTful API currently returns data for the static pages on our site. These pages come in three classes: State, City, and Friendly Neighborhood. The purpose of our site is to help newly hired young professionals choose their career destination city. As the API currently stands it retrieves static information highlighted below - and as we proceed with our development it will retrieve the dynamic information from our database. 
 
 We used the API Blueprint on APIary to create our API. All requests use http GET
 
 **State Information**
 
-The user can request housing information about a single state, multiple states, or all states. 
+/state
+
+The fields associated with state can be found in the UML section of our wiki.
+
+The user can request housing information about a single state, multiple states, or all states. The syntax which will return all state data or multiple state data from the database is not currently set up but below is the API for single states. 
 
 A sample single state call to http://www.virtual-address.space/api/state=CA will produce a json output similar to the following output.
 
@@ -17,13 +23,17 @@ A sample single state call to http://www.virtual-address.space/api/state=CA will
                 "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
                     }
 
-Other calls to virtual-address.space/api/state with differing parameters will produce differing output. 
+Other calls to virtual-address.space/api/state= with differing parameters for the primary key, state_id, will produce differing output. 
 
 **City Information**
 
-Every state has a number of cities, using our service a user will be able to to compare housing and other quality of life factors. They can again request information for a single city, multiple cities, or all the cities - either in the same state or in another. 
+/City
 
-In our sample situation, a user wants to compare housing in San Francisco to housing in Seattle then two calls would be made to our sever. These will return a json object similar to the two sample outputs listed below. 
+The fields associated with city can be found in the UML section of our wiki.
+
+Every state has a number of cities, using our service a user will be able to to compare housing cost and other quality of life factors in later iterations. They can again request information for a single city, multiple cities, or all the cities - either in the same state or in another. Our site will display this information side by side. 
+
+In our sample situation, a user wants to compare housing in San Francisco to housing in Seattle then two calls would be made to our server. These will return a json object similar to the  two sample outputs listed below. 
 
 http://www.virtual-address.space/api/State=CA/City=SanFrancisco
 
@@ -52,7 +62,14 @@ http://www.virtual-address.space/api/State=WA/City=Seattle
 
 
 
+Other calls to virtual-address.space/api/state= with differing parameters for the primary key, city, and the foreign key, state_id, will produce differing output. 
+
+
 **Friendly Neighborhood Information**
+
+/FriendlyNeighborhood
+
+The fields associated with Friendly Neighborhood can be found in the UML section of our wiki.
 
 
 Our final class, Friendly Neighborhoods, helps users find the right district of their city to settle down in. Neighborhoods all have a unique identifying id_key, so they do not need to use the city or state class to identify neighborhoods. Below is a sample call and the approximate json object it would return for the Castro district in San Francisco. 
@@ -70,3 +87,4 @@ http://www.virtual-address.space/api/FriendlyNeighborhood=1394
                     "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
                        }
 
+Other calls to virtual-address.space/api/state= with differing parameters for the primary key, neighborhood_id, will produce differing output. 
