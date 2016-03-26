@@ -25,6 +25,9 @@ A sample single state call to http://www.virtual-address.space/api/state=CA will
 
 Other calls to virtual-address.space/api/state= with differing parameters for the primary key, state_id, will produce differing output. 
 
+To return all state information: 
+A call to virtual-address/space/api/state will return the information for all states. 
+
 ##Cities
 
 /City
@@ -65,6 +68,13 @@ http://www.virtual-address.space/api/State=WA/City=Seattle
 Other calls to virtual-address.space/api/state= with differing parameters for the primary key, city, and the foreign key, state_id, will produce differing output. 
 
 
+To return a json object of cities in a state: 
+www.virtual-address.space/state=##/cities
+
+To return all cities:
+
+www.virtual-address.space/cities
+
 ##Friendly Neighborhoods
 
 /FriendlyNeighborhood
@@ -87,4 +97,8 @@ http://www.virtual-address.space/api/FriendlyNeighborhood=1394
                     "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
                        }
 
-Other calls to virtual-address.space/api/state= with differing parameters for the primary key, neighborhood_id, will produce differing output. 
+Other calls to www.virtual-address.space/api/neighborhood=#### with differing parameters for the primary key, neighborhood_id, will produce differing output. 
+
+To return a json object all neighborhoods call
+
+www.virtual-address.space/api/neighborhood
