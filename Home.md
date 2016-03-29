@@ -44,4 +44,4 @@ Merging master with dev
 
 QA
 
-   git checkout -b temp && git pull dev
+    git checkout -b temp && git pull dev
