@@ -36,6 +36,7 @@ Test your docker-machine to see that the machine is created and running.
 Using the docker-compose command, build and then run the app from the root directory of the repository.
 
 `$ docker-compose build`
+
 `$ docker-compose up -d`
 
  This command loads all of the files in our project directory into carina to allow our web application to run. We used further docker compose commands to initialize the database, although in this iteration of the project we are using static addresses to source the data and not our own database. To run the application locally on our machine we need to get an IP address from docker to use on a local browser. 
