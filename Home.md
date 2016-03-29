@@ -41,3 +41,7 @@ Merging master with dev
     *Fix files* 
     git commit -m "Your Message"
     git push
+
+QA
+
+   git checkout -b temp && git pull dev
