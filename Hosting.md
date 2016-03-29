@@ -22,21 +22,29 @@ With the Carina setup complete, we began to load our web application into to Doc
     $ eval "$(docker-machine env default)"
     $ env | grep DOCKER 
 
+##Setting Up A Dev Environment
+
+In order to set up a docker dev environment on your local machine, you must first create a docker machine.
+`$ docker-machine create -d virtualbox dev`
+This will create a docker VM using the virtual box driver with the name 'dev'.
+
+The next step is to set your environment variables to point to your new docker machine.
+`$ eval "$(docker-machine env dev)"`
+
+Test your docker-machine to see that the machine is created and running.
+`$ docker-machine ls`
+
 ##Docker Compose
-
-After we set up our docker we used docker-compose to run Virtual Address Space. 
-
-We switched into our project directory and ran
-
-    $ docker-compose up
+Using the docker-compose command, build and then run the app from the root directory of the repository.
+`$ docker-compose build
+ $ docker-compose up -d`
 
  This command loads all of the files in our project directory into carina to allow our web application to run. We used further docker compose commands to initialize the database, although in this iteration of the project we are using static addresses to source the data and not our own database. To run the application locally on our machine we need to get an IP address from docker to use on a local browser. 
 
-    $ docker-machine ip 0.0.0.0
+In your browser, navigate to the IP address of your host to view the app in your dev environment.
+`$ docker-machine ip`
 
-will set up our page with an ip address at 0.0.0.0.
-
-We run this ip address and it displays our page if setup was completed properly. 
+Once you can confirm that the page renders at the given IP address, confirm any changes you've made by navigating to any pages impacted.
 
 ##Deploying The Webpage
 
@@ -51,4 +59,3 @@ After another docker compose, we are ready to view the application. We simply ne
 ##Editing the Working Application
 
 After successfully getting our site running on Carina, changing it is a breeze. Simply rebuild the images, push them, and run docker-compose for any changes.
-
