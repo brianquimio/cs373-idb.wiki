@@ -14,3 +14,30 @@ www.virtual-address.space
 5. **Keith Gibson** // [GitHub](https://github.com/kdgbsn)  
     * Keith Gibson is coming back to school for his second degree in Computer Science. His first degree is in Anthropology. He's on the front-end team for this project. He's a master at working under pressure. When he's not studying Keith enjoys riding around on his motorcycle with his wife. 
  
+## GitHub Tips  
+Switching branches. Make sure before you switch you've committed your changes  
+
+    git checkout myBranchName
+
+Pushing changes to the dev repo  
+
+    git checkout dev    
+    git add file(s)
+    git status
+    git commit -m "Your Message"
+    git pull //Makes sure the repo is up to date; No changes were made by anyone on the team
+    //If merge conflicts
+    git status
+    *Fix Files*
+    git commit -m "Merging"
+    git push
+
+Merging master with dev  
+
+    git checkout master
+    git merge dev
+    //If there's a conflict
+    git status
+    *Fix files* 
+    git commit -m "Your Message"
+    git push
