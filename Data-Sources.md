@@ -23,9 +23,10 @@ The [Trulia API](http://developer.trulia.com) offers two libraries for accessing
 ## Python API Wrapper
 
 Virtual Address Space provides a python class for accessing the Trulia API. Our methodology for doing so was to create a class for each Trulia library. Each instance of these classes accept 
-`>>> from static.other.locations import *`
-
-`>>> stats = Stats('My_API_Key')`
+```
+>>> from static.other.locations import *`
+>>> stats = Stats('My_API_Key')
+```
 
 The instance of the Location and Stats classes you just created can be used to query Trulia's RESTful API using the accessor methods.
 
