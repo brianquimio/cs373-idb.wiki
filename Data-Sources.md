@@ -24,7 +24,7 @@ The [Trulia API](http://developer.trulia.com) offers two libraries for accessing
 
 Virtual Address Space provides a python class for accessing the Trulia API. Our methodology for doing so was to create a class for each Trulia library. Each instance of these classes accept 
 ```
->>> from static.other.locations import *`
+>>> from static.other.locations import *
 >>> stats = Stats('My_API_Key')
 ```
 
@@ -46,10 +46,9 @@ get_cities_in_state(state): This method can be called to get a list of OrderedDi
 
 Example call:
 
-`>>> example_locations = Location(My_API_Key)`
-
-`>>> cities_example = example_locations.get_cities_in_state('TX')`
-
-`>>> city = cities_example[0]`
-
-`OrderedDict([('cityId', '00100'), ('name', 'Abbott'), ('longitude', '-97.0802300051232'), ('latitude', '31.8941355016836')])`
+```
+>>> example_locations = Location(My_API_Key)
+>>> cities_example = example_locations.get_cities_in_state('TX')
+>>> city = cities_example[0]
+OrderedDict([('cityId', '00100'), ('name', 'Abbott'), ('longitude', '-97.0802300051232'), ('latitude', '31.8941355016836')])
+```
