@@ -45,10 +45,10 @@ get_cities_in_state(state): This method can be called to get a list of OrderedDi
 
 Example call:
 
-`>>> example_locations = Location(My_API_Key)
+`>>> example_locations = Location(My_API_Key)`
 
->>> cities_example = example_locations.get_cities_in_state('TX')
+`>>> cities_example = example_locations.get_cities_in_state('TX')`
 
->>> city = cities_example[0]
-OrderedDict([('cityId', '00100'), ('name', 'Abbott'), ('longitude', '-97.0802300051232'), ('latitude', '31.8941355016836')])
-`
+`>>> city = cities_example[0]`
+`OrderedDict([('cityId', '00100'), ('name', 'Abbott'), ('longitude', '-97.0802300051232'), ('latitude', '31.8941355016836')])`
+``
