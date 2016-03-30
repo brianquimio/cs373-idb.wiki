@@ -4,13 +4,13 @@
 
 The [Trulia API](http://developer.trulia.com) offers two libraries for accessing dataset.
 
-* [LocationInfo](http://developer.trulia.com/index.php/docs/LocationInfo): Offers geographical location information, including longitude and latitude for the following classes:
+**  [LocationInfo](http://developer.trulia.com/index.php/docs/LocationInfo): Offers geographical location information, including longitude and latitude for the following classes:
 
-** Neighborhoods in a City
-** Cities in a State
-** Counties in a State
-** List of all 50 States
-** Zip codes in a State
+* * Neighborhoods in a City
+* * Cities in a State
+* * Counties in a State
+* * List of all 50 States
+* * Zip codes in a State
 
 * [TruliaStats](http://developer.trulia.com/index.php/docs/TruliaStats): Allows you to access the following statistics pertaining to Trulia's web traffic and for sale listing data on Trulia:
 
