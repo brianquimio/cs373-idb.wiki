@@ -38,7 +38,9 @@ These methods can be used to construct a class that can access dimensional data 
 `>>> example_locations = Location(My_API_Key)`
 
 Accessors -- The Trulia data can be accessed via the following class methods:
-get_cities_in_state(state): This method can be called to get a list of OrderedDicts that represent each city. Each OrderedDict contains the fields below.
+
+### get_cities_in_state(state): 
+This method can be called to get a list of OrderedDicts that represent each city. Each OrderedDict contains the fields below.
 * 'cityId' : a string that is used as a unique identifier for that city
 * 'name' : a string that is the name for that city
 * 'longitude' : the longitudinal coordinates of the city center
