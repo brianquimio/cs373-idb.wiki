@@ -17,6 +17,4 @@
     * [Deploying the Webpage] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#deploying-the-webpage)
     * [Editing the Working Application] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#editing-the-working-application)
 6. [Data Sources](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources)
-    * [RESTful API](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources#restful-api)
-    * [Python API Wrapper](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources#python-api-wrapper)
-    * [Location methods](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources#location-methods)
+    * [Trulia](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources)
