@@ -14,11 +14,11 @@ The [Trulia API](http://developer.trulia.com) offers two libraries for accessing
 
 [TruliaStats](http://developer.trulia.com/index.php/docs/TruliaStats): Allows you to access the following statistics pertaining to Trulia's web traffic and for sale listing data on Trulia:
 
-** Avg. and median listing price of homes on Trulia
-** Avg. and median listing price of homes on Trulia by number of bedrooms
-** Number of listed homes on Trulia
-** Number of listed homes on Trulia by number of bedrooms
-** Percent of total Trulia traffic to locations of interest
+* Avg. and median listing price of homes on Trulia
+* Avg. and median listing price of homes on Trulia by number of bedrooms
+* Number of listed homes on Trulia
+* Number of listed homes on Trulia by number of bedrooms
+* Percent of total Trulia traffic to locations of interest
 
 ## Python API Wrapper
 
