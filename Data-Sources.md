@@ -30,7 +30,7 @@ Virtual Address Space provides a python class for accessing the Trulia API. Our 
 
 The instance of the Location and Stats classes you just created can be used to query Trulia's RESTful API using the accessor methods.
 
-### Location methods
+## Location methods
 These methods can be used to construct a class that can access dimensional data related to Neighborhoods, Zipcodes, Cities, or States.
 
 * Constructor: In order to have create an instance of the Location class, you must first register for an API key (string) with Trulia. Once you have that, you can instantiate this class with a call the constructor method:
