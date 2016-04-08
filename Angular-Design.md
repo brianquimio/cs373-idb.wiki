@@ -17,11 +17,11 @@ However, it does allow for testing of core ideas, such as map embedding and dyna
 
  - **navbarController**._isActive(pageName)_ does a simple string comparison between `$rootScope.currentPage` and `pageName`. It's useful for dynamically adjusting the class of a navbar pill to make it active or not.
 
- **contentController** is attached above everything after the navbar, and is also rootScoped. This is another case where the rootScoping isn't necessary, and should be made locally scoped when possible. _To be honest, this controller is only necessary with this one page design, as it only has one role_, accomplished by:
+**contentController** is attached above everything after the navbar, and is also rootScoped. This is another case where the rootScoping isn't necessary, and should be made locally scoped when possible. _To be honest, this controller is only necessary with this one page design, as it only has one role_, accomplished by:
 
  - **contentController**._showContent(category)_ expects a string, and compares that string to a rootScoped attribute. The concept here was that only content related to the category would display; this is only useful with a one-page design, and once front-end routing is implemented, this entire controller can be retired.
 
- **tableController** ought to be attached above any tables in the HTML; it is locally scoped, and contains several functions to dynamically create and update tables in the view, utilizing the dynamically created `headers`, `rows`, `sorting`, and `shownColumns` attributes. There are several helper functions which are easy to decipher, so I'll focus on the key functions here:
+**tableController** ought to be attached above any tables in the HTML; it is locally scoped, and contains several functions to dynamically create and update tables in the view, utilizing the dynamically created `headers`, `rows`, `sorting`, and `shownColumns` attributes. There are several helper functions which are easy to decipher, so I'll focus on the key functions here:
 
  - **tableController**_buildTable()_ resets and rebuilds all the attributes in the table `$scope`, by reading an array of row objects. The keys of the first row object are used for the headers (and are also added as keys to `shownColumns`), and then each row is passed into the `rows` array attribute. _It will need an update to accept passed data, since it currently relies on a static data object for testing purposes. Once this happens, it should be possible simplify the building of the rows._
 
