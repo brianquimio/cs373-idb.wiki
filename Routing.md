@@ -8,7 +8,7 @@ For instance
 @app.route('/api/cities/<cityID>')
 def api_city_spec(cityID):
 
-will take the cityID for the given city and then use that key to access the data in our database with it. This is then returned as a json file by the function. This json is used by the front end to populate the webpage with city data. There are 6 api functions
+will take the cityID for the given city and then use that key to access the data in our database with it. This is then returned as a json file by the function. This json is used by the front end to populate the webpage with city data. There are 6 api functions:
 
 @app.route('/api/state/')
 def api_state_all():
