@@ -21,3 +21,7 @@
 7. [Models](https://github.com/brianquimio/cs373-idb/wiki/Models)
 8. [Routing](https://github.com/brianquimio/cs373-idb/wiki/Routing)
 9. [Angular Design](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design)
+    * [Overview](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#overview)
+    * [Controllers & Functions](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#controllers--functions)
+    * [Pros & Cons](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#pros-and-cons)
+    * [Next Steps](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#next-steps)
