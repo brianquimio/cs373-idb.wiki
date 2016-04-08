@@ -8,7 +8,7 @@ www.virtual-address.space
     * Favorite quote: “Don’t be afraid to fail. Don’t waste energy trying to cover up failure. Learn from your failures and go on to the next challenge. It’s ok to fail. If you’re not failing, you’re not growing.” - H. Stanley Judd
 2. **Adam Alloy** // [GitHub](https://github.com/adamalloy)  
     * A senior CS student with a psych minor. He's on the back end team, specializing in RESTful APIs and technical documentation. Like half of Austin, he came here from California and has no intention of leaving. On the side he is building on an online student art gallery and is excited to learn more about web development through this project. His hobbies include writing, rapping, dancing and stand up. 
-    * Favorite quote: "Chaos isn't a pit. Chaos is a latter" - Little Finger
+    * Favorite quote: "Chaos isn't a pit. Chaos is a ladder" - Little Finger
 3. **Stephen Perl** // [GitHub](https://github.com/shperl)  
     * Stephen Perl is a senior studying Computer Science at UT Austin, with an Advertising major under his belt. He works at EA as a data analyst and is our team leader for the first phase of the project, using skills he learned at work to keep us organized. He is also on the back end team, specializing in UML and docker. He just got a puppy, word on Slack is the puppy is very cute.
     * Favorite quote: "Is that why it's not working!? If that's, why I'm gonna -incoherent muttering-.   
