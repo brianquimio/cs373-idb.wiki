@@ -20,3 +20,4 @@
     * [Trulia](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources#trulia)
 7. [Models](https://github.com/brianquimio/cs373-idb/wiki/Models)
 8. [Routing](https://github.com/brianquimio/cs373-idb/wiki/Routing)
+9. [Angular Design](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design)
