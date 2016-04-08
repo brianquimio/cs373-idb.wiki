@@ -147,6 +147,8 @@ To make a GET request for all state data a user makes a call to http://www.virtu
 This GET request will return a json array of state information. Our front end uses this call to populate all state pages. 
 
 A sample single state call to http://www.virtual-address.space/api/cities will produce a json output similar to the following output, only it will contain the following information for every city in our database, not just 3.
+
+
 http://www.virtual-address.space/api/City=SanFrancisco
 
         {
@@ -210,19 +212,12 @@ http://www.virtual-address.space/api/City=SanFrancisco
             }]
         }
         
+## GET A Specific City 
 
-http://www.virtual-address.space/api/State=WA/City=Seattle
++ Parameters
+    + City (required, string) 
 
-                "San Francisco": {
-                "City": "San Francisco",
-                "State_name": "California",
-                "Property Type": "All Properties",
-                "Num Properties": 195,
-                "Avg Listing": 1669854,
-                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getCityStats&city=San%20Francisco&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
-                    }
-
-
+A call to http://www.virtual-address.space/api/cities/<city> will return the housing data for the specified city. The city is the city name, a unique string. For instance, to retrieve the data for Seattle you simply need to enter Seattle as the required string.. A GET request for Seattle will return the following json.
 
 
                 "Seattle": {
@@ -236,30 +231,46 @@ http://www.virtual-address.space/api/State=WA/City=Seattle
 
 
 
-Other calls to virtual-address.space/api/state= with differing parameters for the primary key, city, and the foreign key, state_id, will produce differing output. 
-
-
-To return a json object of cities in a state: 
-www.virtual-address.space/state=##/cities
-
-To return all cities:
-
-www.virtual-address.space/cities
+Other calls to virtual-address.space/api/cities/<city> with differing parameters will produce differing output.
 
 ##Friendly Neighborhoods
 
-/FriendlyNeighborhood
 
-The fields associated with Friendly Neighborhood can be found in the UML section of our wiki.
+Our final class, Friendly Neighborhoods, helps users find the right district of their city to settle down in. Neighborhoods all have a unique identifying id_key, so they do not need to use the city or state class to identify neighborhoods. 
 
+Our API supports two calls that return json information about real estate data for different neighborhoods in US cities. The json files return the following information: neighborhood, neighborhoodID, City, State Code, type of property, number of properties, average listing price for the state's properties, and the trulia resource uri. 
 
-Our final class, Friendly Neighborhoods, helps users find the right district of their city to settle down in. Neighborhoods all have a unique identifying id_key, so they do not need to use the city or state class to identify neighborhoods. Below is a sample call and the approximate json object it would return for the Castro district in San Francisco. 
+We do not provide housing data for every neighborhood in America. Rather we provide information for neighborhood in cities that people are likely to move to. A user can request data for either a single neighborhood or every neighborhood in our database. 
 
-http://www.virtual-address.space/api/FriendlyNeighborhood=1394
+## GET All Neighborhoods
 
-    {
-                    "Neighborhoods": "Castro",
-                    "nID": 1394,
+http://www.virtual-address.space/api/neighborhoods
+
+To make a GET request for all state data a user makes a call to http://www.virtual-address.space/api/neighborhoods
+
+This GET request will return a json array of neighborhood information. Our front end uses this call to populate all nieghborhood pages. 
+
+A sample single state call to http://www.virtual-address.space/api/neighborhood will produce a json output similar to the following output, only it will contain the following information for every neighborhood in our database, not just 2.
+
+        {
+                "Castro":{
+                "Neighborhoods": "Castro",
+                "nID": 1394,
+                "City": "San Fransisco",
+                "StateID": "CA",
+                "Property Type": "All Properties",
+                "Num Properties": 10,
+                "Avg Listing": 849000,
+                "# of "1-bed" Properties": 195,
+                "Average '1-bed' Listings": 185000,
+                "# of "2-bed" Properties: 65,
+                "Average '2-bed' Listing": 264000,
+                "# of '3-bed' Listings": 40,
+                "Average '3-bed' Listing": 312000,
+                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                    },
+                    "Neighborhoods": "Tenderloin",
+                    "nID": 1395,
                     "City": "San Fransisco",
                     "StateID": "CA",
                     "Property Type": "All Properties",
@@ -268,8 +279,36 @@ http://www.virtual-address.space/api/FriendlyNeighborhood=1394
                     "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
                        }
 
-Other calls to www.virtual-address.space/api/neighborhood=#### with differing parameters for the primary key, neighborhood_id, will produce differing output. 
+## Pick A Specific Neighborhood 
 
-To return a json object all neighborhoods call
+http://www.virtual-address.space/api/neighborhood/<1394>
 
-www.virtual-address.space/api/neighborhood
++ Parameters
+    + nID(required, integer) - ID number of the neighborhood
+        
+
+A call to http://www.virtual-address.space/api/neighborhood/<nID> will return the housing data for the specified neighborhood. The nID is a unique number identify, every neighborhood has it's own nID so there is no need to use city or state to look up neighborhood. For instance, if you wanted to look up housing information for the Castro in San Francisco you would call http://www.virtual-address.space/api/neighborhood/<nID> A GET request for the Castro will return the following json.
+
+        {
+                "Castro":{
+                "Neighborhoods": "Castro",
+                "nID": 1394,
+                "City": "San Fransisco",
+                "City_url": "/static-city-san-francisco",
+                "StateID": "CA",
+                "State_url": "static-state-california",
+                "Property Type": "All Properties",
+                "Nearby Parks": "Golden Gate Park"
+                "Num Properties": 10,
+                "Avg Listing": 849000,
+                "# of "1-bed" Properties": 195,
+                "Average '1-bed' Listings": 185000,
+                "# of "2-bed" Properties: 65,
+                "Average '2-bed' Listing": 264000,
+                "# of '3-bed' Listings": 40,
+                "Average '3-bed' Listing": 312000,
+                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getNeighborhoodStats&neighborhoodId=1394&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                    },
+        }
+
+Other calls with differing parameters for nID will return different data. 
