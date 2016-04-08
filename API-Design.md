@@ -10,40 +10,206 @@ We used the API Blueprint on APIary to create our API. All requests use http GET
 
 ##States
 
-/state
+http://www.virtual-address.space/api/state
 
-The fields associated with state can be found in the UML section of our wiki.
+Our API supports two calls that return json information about real estate data for US states. The json files return the following information: stateid, state name, property type, number of properties, average listing price for the state's properties, and the trulia resource uri. 
 
-The user can request housing information about a single state, multiple states, or all states. The syntax which will return all state data or multiple state data from the database is not currently set up but below is the API for single states. 
+The user can request housing information about a single state or for all states. To compare information for two states a user must make multiple single state calls. 
 
-A sample single state call to http://www.virtual-address.space/api/state=CA will produce a json output similar to the following output.
+##GET List of All States
 
-    {
-                "State": "California",
-                "Stateid": "CA",
-                "Property Type": "All Properties",
-                "Num Properties": 36309,
-                "Avg Listing": 759071,
-                "State Parks": "Yosemite, Joshua Tree, Golden Gate Park"
-                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+To make a GET request for all state data a user makes a call to http://www.virtual-address.space/api/state
+
+This GET request will return an array of state information. Our front end uses this call to populate all state pages. 
+
+A sample single state call to http://www.virtual-address.space/api/state will produce a json output similar to the following output, only it will contain the following information for all 50 states, not just 3.
+
+        {
+        "Stateid": "CA",
+        "California": {
+            "State": "California":{
+                 "Cities": [{
+                    "City": "Los Angeles",
+                    },
+                    {"City": "San Francisco"
+                    },
+                    {"City": "Sacremento"}],
+            "Date": 2016-03-22,
+            "# of 'All' Properties": 300,
+            "Average Listing": 225000,
+            "# of '1-Bed' Properties": 195,
+            "Average '1-Bed' Listing": 185000,
+            "# of '2-Bed' Properties": 65,
+            "Average '2-Bed' Listing": 264000,
+            "# of '3-Bed' Properties": 40,
+            "Average '3-Bed' Listing": 312000,
+            "Date": 2016-03-22,
+            "Num Properties": 300,
+            "Avg Listing": 49017,
+            "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                    }
+            },
+        "New York": {
+            "State": "NY",
+            "State": "New York":{
+                 "Cities": [{
+                    "City": "New York City",
+                    },
+                    {"City": "Brooklyn"
+                    },
+                    {"City": "Queens"}],
+            "Date": 2016-03-22,
+            "# of 'All' Properties": 300,
+            "Average Listing": 225000,
+            "# of '1-Bed' Properties": 195,
+            "Average '1-Bed' Listing": 185000,
+            "# of '2-Bed' Properties": 65,
+            "Average '2-Bed' Listing": 264000,
+            "# of '3-Bed' Properties": 40,
+            "Average '3-Bed' Listing": 4000,           
+            "Date": 2016-03-15
+            "Num Properties": 700,
+            "Avg Listing": 89210,
+            "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=NY&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                    },
+        "Texas": {
+            "Stateid": "TX",
+            "State": "Texas":{
+                 "Cities": [{
+                    "City": "Austin"},
+                    {"City": "Houston"},
+                    {"City": "Dallas"}],
+            "Date": 2016-03-22,
+            "# of 'All' Properties": 300,
+            "Average Listing": 225000,
+            "# of '1-Bed' Properties": 195,
+            "Average '1-Bed' Listing": 185000,
+            "# of '2-Bed' Properties": 65,
+            "Average '2-Bed' Listing": 264000,
+            "# of '3-Bed' Properties": 40,
+            "Average '3-Bed' Listing": 312000,
+            "Date": 2016-03-15
+            "Num Properties": 300,
+            "Avg Listing": 49017,
+            "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=NY&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                    }
+                }
+        }
+
+##GET Single State Information
+
++ Parameters
+    + Stateid (required, string) 
+
+A call to http://www.virtual-address.space/api/state/<stateid> will return the data for the specified state. The stateid is a two letter abbreviated code which is unique to the state. For instance, the code for California is CA. A GET request with the CA code will return the following json.
+
+        {
+         "Stateid": "CA",
+        "California": {
+            "State": "California":[{
+                 "Cities": [{
+                    "City": "Los Angeles",
+                    "url": "#"
+                    },
+                    {"City": "San Francisco"
+                    "url": "#"
+                    },
+                    {"City": "Sacremento",
+                    "url": "#"}],
+                    "Date": 2016-03-22,
+                    "# of 'All' Properties": 300,
+                    "Average Listing": 225000,
+                    "# of '1-Bed' Properties": 195,
+                    "Average '1-Bed' Listing": 185000,
+                    "# of '2-Bed' Properties": 65,
+                    "Average '2-Bed' Listing": 264000,
+                    "# of '3-Bed' Properties": 40,
+                    "Average '3-Bed' Listing": 312000,
+            "Date": 2016-03-22,
+            "Num Properties": 300,
+            "Avg Listing": 49017,
+            "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getStateStats&state=CA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
                     }
 
-Other calls to virtual-address.space/api/state= with differing parameters for the primary key, state_id, will produce differing output. 
-
-To return all state information: 
-A call to virtual-address/space/api/state will return the information for all states. 
 
 ##Cities
 
-/City
+http://www.virtual-address.space/api/cities
 
-The fields associated with city can be found in the UML section of our wiki.
+Our API supports two calls that return json information about real estate data for US cities. The json files return the following information: stateid, state name, property type, number of properties, average listing price for the state's properties, and the trulia resource uri. 
 
-Every state has a number of cities, using our service a user will be able to to compare housing cost and other quality of life factors in later iterations. They can again request information for a single city, multiple cities, or all the cities - either in the same state or in another. Our site will display this information side by side. 
+Every state has a number of cities. We do not provide housing data for every single city in the United States - rather we pick certain cities that are more likely to  They can again request information for a single city or all the cities in our database. 
 
-In our sample situation, a user wants to compare housing in San Francisco to housing in Seattle then two calls would be made to our server. These will return a json object similar to the  two sample outputs listed below. 
+## GET All Cities 
 
-http://www.virtual-address.space/api/State=CA/City=SanFrancisco
+To make a GET request for all state data a user makes a call to http://www.virtual-address.space/api/cities
+
+This GET request will return a json array of state information. Our front end uses this call to populate all state pages. 
+
+A sample single state call to http://www.virtual-address.space/api/cities will produce a json output similar to the following output, only it will contain the following information for every city in our database, not just 3.
+http://www.virtual-address.space/api/City=SanFrancisco
+
+        {
+            "Cities":[{    
+                "Austin": {
+                "City": "Austin": [
+                "State": "Texas",
+                "Neighborhoods": [{"neighborhoods": "West Campus" },
+                    {"neighborhoods": "North University"},
+                    {"neighborhoods": "Hyde Park"}],
+                "Date": 2016-03-22
+                "# of 'All' Properties": 300,
+                "Avg Listing": 225000,
+                "# of "1-bed" Properties": 195,
+                "Average '1-bed' Listings": 200,000,
+                "# of "2-bed" Properties: 65,
+                "Average '2-bed' Listing": 264000,
+                "# of '3-bed' Listings": 40,
+                "Average '3-bed' Listing": 312000,
+                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getCityStats&city=Seattle&state=WA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                }],
+                "Date": 2016-03-15,
+                "# of Properties": 10,
+                "Avg. Listing Price:": 50000
+                },
+                "Houston": {
+                "City": "Houston",
+                "State": "Texas",
+                "Neighborhoods": [{"neighborhoods": "Cypress"},
+                    {"neighborhoods": "Bellaire"},
+                    {"neighborhoods": "Alief"}],
+                "Date": 2016-03-22
+                "# of 'All' Properties": 300,
+                "Avg Listing": 225000,
+                "# of "1-bed" Properties": 195,
+                "Average '1-bed' Listings": 185000,
+                "# of "2-bed" Properties: 65,
+                "Average '2-bed' Listing": 264000,
+                "# of '3-bed' Listings": 40,
+                "Average '3-bed' Listing": 312000,
+                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getCityStats&city=Seattle&state=WA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                },
+                "Dallas": {
+                "City_url": "static-city-austin"
+                "City": "Dallas",
+                "State": "Texas",
+                "Neighborhoods": [{"neighborhoods": "Cypress"},
+                    {"neighborhoods": "Bellaire"},
+                    {"neighborhoods": "Alief"}],
+                "Date": 2016-03-22
+                "# of 'All' Properties": 300
+                "Avg Listing": 225000,
+                "# of "1-bed" Properties": 195,
+                "Average '1-bed' Listings": 185000,
+                "# of "2-bed" Properties: 65,
+                "Average '2-bed' Listing": 264000,
+                "# of '3-bed' Listings": 40,
+                "Average '3-bed' Listing": 312000,
+                "resourceURI": "http://api.trulia.com/webservices.php?library=TruliaStats&function=getCityStats&city=Seattle&state=WA&startDate=2016-01-01&endDate=2016-03-22&statType=listings&apikey=nctn3tmtxydytsqj6bmzjzrg"
+                },
+            }]
+        }
+        
 
 http://www.virtual-address.space/api/State=WA/City=Seattle
 
