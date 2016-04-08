@@ -18,3 +18,5 @@
     * [Editing the Working Application] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#editing-the-working-application)
 6. [Data Sources](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources)
     * [Trulia](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources#trulia)
+7. [Models](https://github.com/brianquimio/cs373-idb/wiki/Models)
+8. [Routing](https://github.com/brianquimio/cs373-idb/wiki/Routing)
