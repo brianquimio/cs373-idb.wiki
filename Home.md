@@ -17,7 +17,7 @@ www.virtual-address.space
     * Favorite quote: "Life begins at the end of your comfort zone" - Neale Donald Walsch
 5. **Keith Gibson** // [GitHub](https://github.com/kdgbsn)  
     * Keith Gibson is coming back to school for his second degree in Computer Science. His first degree is in Anthropology. He's on the front-end team for this project. He's a master at working under pressure. When he's not studying Keith enjoys riding around on his motorcycle with his wife. 
-    * Favorite quote: "Make a man a fire, and he will be warm for a night. Set a man on fire, and he will be warm for the rest of his life" -Unknown
+    * Favorite quote: "Make a man a fire, and he will be warm for a night. Set a man on fire, and he will be warm for the rest of his life" - Terry Prachet
 
 ## GitHub Tips  
 Switching branches. Make sure before you switch you've committed your changes  
