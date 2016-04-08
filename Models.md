@@ -28,6 +28,8 @@ City contains housing information at a city level
 
 ##Neighborhood
 
+Neighborhood contains housing information at a neighborhood level
+
 | Name of Data | What Kind of Data |
 | ------------ | :----------------: |
 | neighborhood_id  | unique numeric id for the neighborhood |
