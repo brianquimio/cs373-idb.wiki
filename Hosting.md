@@ -20,23 +20,24 @@ When the docker daemon is initialized, a virtual bridge is created on the host t
 
 Carina Clusters are composed of nodes, which are composed of a Swarm agent, a Docker Engine, and your Docker containers. The Swarm agent runs containers on its node by accepting commands from the Swarm manager. It utilizes the Docker Engine (or runtime environment) to actually run these containers.
 
-#How do you set up the Rackspace server?
+#How do you set up the Carina Cluster?
 
-##Deploying the App to Carina
+##Getting started with Carina
 
-The Virtual-Address.Space app is deployed via a Carina cluster using docker-compose. First, a Carina Cluster must be created and connected to, see documentation [here](https://getcarina.com/docs/tutorials/create-connect-cluster/). To create and start a local docker-machine use the following command:
+The Virtual-Address.Space app is deployed via a Carina cluster using docker-compose. The first step is setting up a Carina Cluster. To do this, see documentation [here](https://getcarina.com/docs/tutorials/create-connect-cluster/). If you'd like to run this on your localhost, create and start a local docker-machine by using the following command:
 
 ```
 $ docker-machine create <name-of-machine>
 $ docker-machine start <name-of-machine>
+$ eval "$(docker-machine env <name-of-machine>)"  
 $ docker-machine ls
 NAME      ACTIVE   DRIVER       STATE   URL   SWARM   DOCKER    ERRORS
-<name-of-machine>   -        virtualbox   Running                  
+<name-of-machine>   *        virtualbox   Running                
 ``` 
 
-This machine
+The docker containers can also be run on a Carina node. In order to do this you must first source your docker.env file that you downloaded in the Carina tutorial for creating and connecting to a cluster. If this is your first time using docker, you should first set up your environment variables before sourcing the file:
 
-    cd Downloads/vas_cluster
+    $ cd Path/To/Your/Cluster/Certs/<name-of-cluster-file>
     $ mkdir -p $HOME/bin
     $ mv docker-1.10.1 $HOME/bin/docker
     $ chmod u+x $HOME/bin/docker
@@ -44,9 +45,56 @@ This machine
     $ if [ -f ~/.bash_profile ]; then echo 'export PATH=$HOME/bin:$PATH' >> $HOME/.bash_profile; fi
     $ source docker.env
 
-Then we created a network with
+If you've done this previously, simply source the environment file like so:
 
-    docker network create wordnet
+```
+$ cd Path/To/Your/Cluster/Certs/<name-of-cluster-file>
+$ source docker.env
+```
+
+In our repository we have provided the following scripts for deployment to Carina:
+
+**destroy.sh**: This bash script runs to docker compose commends. The first docker-compose command stops all running docker containers and the second removes and exited containers.
+
+```
+bash destroy.sh
+```
+
+or
+
+
+```
+docker-compose --file docker-compose-dark.yml stop && docker-compose --file docker-compose-dark.yml rm
+```
+
+
+***deploy.sh***:This bash script builds all of the images specified in the docker-compose-common.yml file that is extended by the docker-compose-dark.yml file. In our application, the directories for lb, app, and db are referenced. Each contains a Dockerfile. These are all built and then subsequently run by the deploy.sh script's `docker-compose up` call. Finally the ip address of your Carina node and port number for the load balancer (the service that serves our application to the end user) is printed to the screen. The value returned can be pasted into your browser and the app can be viewed.
+
+```
+bash deploy.sh
+```
+
+or
+
+```
+docker-compose --file docker-compose-dark.yml build
+docker-compose --file docker-compose-dark.yml up -d
+docker port pythonwebapp_lb 80
+```
+
+***initDB.sh***: A script that initializes the database by executing the "create_db" flask app manager command. For the purposes of the virtual-address.space database, the initDB.sh script should be called with mysql as an argument.
+
+```
+$ bash initDB.sh mysql
+```
+
+or
+
+```
+docker-compose --file docker-compose-dark.yml run -d --rm --no-deps app python app.py create_db
+```
+
+
 
 ##Setting Up A Dev Environment
 
@@ -78,16 +126,12 @@ In your browser, navigate to the IP address of your host to view the app in your
 
 Once you can confirm that the page renders at the given IP address, confirm any changes you've made by navigating to any pages impacted.
 
-##Deploying The Webpage
+##Deploying The App
 
-Once Virtual Address Space runs locally, we use Carina to deploy it across the world wide web. We built a few application images and pushed them to Docker Hub. We use declare images to do this, and include all folders we want in the image.
+The three scripts above should be run when deploying the app to a production or development cluster on Carina.
 
-    $declare -a images=(lb app db)
-
-After another docker compose, we are ready to view the application. We simply need to run docker port and specify a port number and Virtual Address Space is ready to go! 
-
-    $docker port vas_lb 5000
-
-##Editing the Working Application
-
-After successfully getting our site running on Carina, changing it is a breeze. Simply rebuild the images, push them, and run docker-compose for any changes.
+```
+$ bash destroy.sh
+$ bash deploy.sh
+$ bash initDB.sh
+```
