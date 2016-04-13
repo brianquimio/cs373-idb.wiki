@@ -24,6 +24,10 @@ Carina Clusters are composed of nodes, which are composed of a Swarm agent, a Do
 
 ##Getting started with Carina
 
+Prerequisites: 
+[Install Docker (mac)](https://getcarina.com/docs/tutorials/docker-install-mac/)
+[Install Docker (pc)](https://getcarina.com/docs/tutorials/docker-install-pc/)
+
 The Virtual-Address.Space app is deployed via a Carina cluster using docker-compose. The first step is setting up a Carina Cluster. To do this, see documentation [here](https://getcarina.com/docs/tutorials/create-connect-cluster/). If you'd like to run this on your localhost, create and start a local docker-machine by using the following command:
 
 ```
