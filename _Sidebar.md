@@ -13,7 +13,7 @@
     * [Embedding-Media Services](https://github.com/brianquimio/cs373-idb/wiki/Tools#embedding-media-services)
 5. [Hosting](https://github.com/brianquimio/cs373-idb/wiki/Hosting)
     * [What is Docker and Carina?] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#what-is-docker-and-carina)
-    * [Docker Compose] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#docker-compose)
+    * [How do you set up the Carina cluster?] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#how-do-you-set-up-the-carina-cluster)
     * [Deploying the Webpage] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#deploying-the-webpage)
     * [Editing the Working Application] (https://github.com/brianquimio/cs373-idb/wiki/Hosting#editing-the-working-application)
 6. [Data Sources](https://github.com/brianquimio/cs373-idb/wiki/Data-Sources)
