@@ -108,6 +108,8 @@ The three scripts above should be run when deploying the app to a production or 
 
 ```
 $ bash destroy.sh
+Going to remove pythonwebapp_db, pythonwebapp_db_data, pythonwebapp_lb, cs373idb_app_1
+Are you sure? [yN] y
 $ bash deploy.sh
-$ bash initDB.sh
+$ bash initDB.sh mysql
 ```
