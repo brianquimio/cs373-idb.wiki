@@ -54,7 +54,7 @@ $ source docker.env
 
 In our repository we have provided the following scripts for deployment to Carina:
 
-**destroy.sh**: This bash script runs to docker compose commends. The first docker-compose command stops all running docker containers and the second removes and exited containers.
+***destroy.sh***: This bash script runs to docker compose commends. The first docker-compose command stops all running docker containers and the second removes and exited containers.
 
 ```
 bash destroy.sh
