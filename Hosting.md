@@ -98,33 +98,9 @@ docker-compose --file docker-compose-dark.yml run -d --rm --no-deps app python a
 
 ##Setting Up A Dev Environment
 
-In order to set up a docker dev environment on your local machine, you must first create a docker machine.
+If you'd like to set up a development environment on Carina, a separate cluster should be created. This can be sourced by following the steps in the Carina Tutorial for Creating and Connecting to a cluster. Changes to the application should always be deployed to the development and be tested for user acceptance before being deployed on the production cluster.
 
-`$ docker-machine create -d virtualbox dev`
-
-This will create a docker VM using the virtual box driver with the name 'dev'.
-
-The next step is to set your environment variables to point to your new docker machine.
-
-`$ eval "$(docker-machine env dev)"`
-
-Test your docker-machine to see that the machine is created and running.
-
-`$ docker-machine ls`
-
-##Docker Compose
-Using the docker-compose command, build and then run the app from the root directory of the repository.
-
-`$ docker-compose build`
-
-`$ docker-compose up -d`
-
- This command loads all of the files in our project directory into carina to allow our web application to run. We used further docker compose commands to initialize the database, although in this iteration of the project we are using static addresses to source the data and not our own database. To run the application locally on our machine we need to get an IP address from docker to use on a local browser. 
-
-In your browser, navigate to the IP address of your host to view the app in your dev environment.
-`$ docker-machine ip`
-
-Once you can confirm that the page renders at the given IP address, confirm any changes you've made by navigating to any pages impacted.
+If you'd like to set up a local dev environment to test changes locally, simply create a docker-machine locally, source the machine's ip address using the `$ eval "$(docker-machine env <name-of-machine>)"` command, and deploy the app using the commands below.
 
 ##Deploying The App
 
