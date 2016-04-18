@@ -24,6 +24,7 @@ This GET request will return an array of state information. Our front end uses t
 
 A sample single state call to http://www.virtual-address.space/api/state will produce a json output similar to the following output, only it will contain the following information for NY, CA, TX, WA (our areas of interest).
 
+```
 {
   "CA": {
     "latitude": "37.261463",
@@ -290,6 +291,7 @@ A call to http://www.virtual-address.space/api/state/<state_code> will return th
     }
   }
 }
+```
 
 ##Cities
 
@@ -310,6 +312,7 @@ A sample single state call to http://www.virtual-address.space/api/cities will p
 
 http://www.virtual-address.space/api/cities/<cityID>
 
+```
         {
             "Cities":[{    
                 "Austin": {
@@ -370,7 +373,8 @@ http://www.virtual-address.space/api/cities/<cityID>
                 },
             }]
         }
-        
+```
+       
 ## GET A Specific City 
 
 + Parameters
@@ -378,6 +382,7 @@ http://www.virtual-address.space/api/cities/<cityID>
 
 A call to http://www.virtual-address.space/api/cities/<cityID> will return the housing data for the specified city. The city ID is the unique identifier for a city. For instance, to retrieve the data for Austin you simply need to enter the City ID returned in the response received at the all cities query. A GET request for Austin will return a list of all neighborhoods in a city as well as the summary of listing statistics for that city in the following json.
 
+```
 {
   "neighborhoods": {
     "11756": {
@@ -5139,7 +5144,7 @@ A call to http://www.virtual-address.space/api/cities/<cityID> will return the h
     }
   }
 }
-
+```
 
 Other calls to virtual-address.space/api/cities/<city> with differing parameters will produce differing output.
 
@@ -5162,6 +5167,7 @@ This GET request will return a json array of neighborhood information. Our front
 
 A sample single state call to http://www.virtual-address.space/api/neighborhood will produce a json output similar to the following output, only it will contain the following information for every neighborhood in our database, not just 2.
 
+```
 {
   "1008": {
     "city_id": "60102",
@@ -5194,6 +5200,7 @@ A sample single state call to http://www.virtual-address.space/api/neighborhood 
     "state_code": "CA"
   }
 }
+```
 
 ## Pick A Specific Neighborhood 
 
