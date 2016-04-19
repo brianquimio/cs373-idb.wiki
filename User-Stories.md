@@ -37,7 +37,7 @@
 * Assumptions:
 * Actual Time:
 
-**7. Improve the data models**
+**7. Links from models to models**
 * Estimated Time:  
 * Description:
 * Assumptions:
