@@ -19,19 +19,31 @@
 * Assumptions:
 * Actual Time:
 
-**4. Create a page that exercises the API of another group
+**4. Create a page that exercises the API of another group**
 * Estimated Time:  
 * Description:
 * Assumptions:
 * Actual Time:
 
-**5. Create a critique of your website and another group's website**
+**5. Create a critique of your website and another group's website**  
 * Estimated Time:  
 * Description:
 * Assumptions:
 * Actual Time:
 
 **6. Unit Tests button passing and working**
+* Estimated Time:  
+* Description:
+* Assumptions:
+* Actual Time:
+
+**7. Improve the data models**
+* Estimated Time:  
+* Description:
+* Assumptions:
+* Actual Time:
+
+**8. Get the API working**
 * Estimated Time:  
 * Description:
 * Assumptions:
