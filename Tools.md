@@ -10,9 +10,9 @@
 
 ##Embedding-Media Services  
 * **Google Maps**: A desktop web mapping service. Embedded maps are an easy way to view the geolocation of a region a user has selected.
-* **Yelp**: Publishes reviews about local businesses. Embedded Yelp reviews are an easy way to view the top local businesses of a region a user has selected. 
+* ~~**Yelp**: Publishes reviews about local businesses. Embedded Yelp reviews are an easy way to view the top local businesses of a region a user has selected.~~ Yelp was scrapped, due to time constraints limiting our ability to conform to Yelps standards; it was decided that this could be added at a later date, but to initially focus on the core application.
 
 ##Collaboration
 * **Slack**: Brings all your communication together in one place. It's real-time messaging, archiving, and search for modern teams. Slack integration lets you connect with all your tools (e.g. GitHub and Trello) to avoid constant switching between apps, increasing overall team productivity. 
 * **GitHub**: A web-based Git repository hosting service. It offers all of the the distributed revision control and source control management functionality of Git as well as other features like bug tracking, feature requests, task management, and wikis. 
-* **Trello**: A web-based project management application. A Trello board is a list of lists, filled with cards, used by you and your team. It increases the overall velocity of development by providing the big picture all the way down to the small details.
+* ~~**Trello**: A web-based project management application. A Trello board is a list of lists, filled with cards, used by you and your team. It increases the overall velocity of development by providing the big picture all the way down to the small details.~~ With our group being so small, we ended up scrapping Trello, since it wasn't being kept up with. Had the team been larger, it would have become more worthwhile, but given the nature of the project, we chose to streamline our process down to Slack and GitHub.
