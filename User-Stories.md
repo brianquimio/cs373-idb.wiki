@@ -6,7 +6,7 @@
 * Story Points: 5
 * Description: The results must be contextualized and clickable. Must support multi-word search.
 * Assumptions: We've brainstormed a couple ideas. More details found [here](https://github.com/brianquimio/cs373-idb/wiki/Search).
-* Actual Time: TODO
+* Actual Time: 7 hrs
 
 **2. Revamp design of website**
 * Estimated Time:  6 hrs
@@ -44,11 +44,11 @@
 * Actual Time: TODO
 
 **7. Links from models to models**
-* Estimated Time: TODO
-* Story Points: TODO
+* Estimated Time: 3 hrs
+* Story Points: 3
 * Description: Need to ensure there are no broken links. 
 * Assumptions: We can dynamically generate these links with angular.
-* Actual Time: TODO
+* Actual Time: 3 hrs
 
 **8. Get the API working**
 * Estimated Time: TODO
@@ -58,15 +58,15 @@
 * Actual Time: TODO
 
 **9. Routing**
-* Estimated Time: TODO
-* Story Points: TODO
-* Description: TODO
-* Assumptions: TODO
-* Actual Time: TODO
+* Estimated Time: 2 hrs
+* Story Points: 2
+* Description: Map URLs to views (angular) and functions (flask) with no dead links.
+* Assumptions: We already had a general understanding of how this works from Phase II. 
+* Actual Time: 5 hrs
 
 **10. Pagination**
-* Estimated Time: 3
+* Estimated Time: 3 hrs
 * Story Points:  3
 * Description: Each model table can be fairly large so pagination would be nice to have.
 * Assumptions: We can probably use angular to implement this. 
-* Actual Time: TODO
+* Actual Time: 2 hrs
