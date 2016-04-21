@@ -25,3 +25,4 @@
     * [Pros & Cons](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#pros-and-cons)
     * [Next Steps](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#next-steps)
 10. [User Stories](https://github.com/brianquimio/cs373-idb/wiki/User-Stories)
+11. [Search](https://github.com/brianquimio/cs373-idb/wiki/Search)
