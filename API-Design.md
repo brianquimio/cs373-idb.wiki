@@ -10,7 +10,7 @@ We used the API Blueprint on APIary to create our API. All requests use http GET
 
 ##States
 
-http://www.virtual-address.space/api/state
+http://www.virtual-address.space/api/states
 
 Our API supports two calls that return json information about real estate data for US states. The json files return the following information: stateid, state name, property type, number of properties, average listing price for the state's properties, and the trulia resource uri. 
 
@@ -57,7 +57,7 @@ A sample single state call to http://www.virtual-address.space/api/state will pr
 + Parameters
     + Stateid (required, string) 
 
-A call to http://www.virtual-address.space/api/state/<state_code> will return the data for the specified state. The stateid is a two letter abbreviated code which is unique to the state. For instance, the code for Texas is TX. A GET request with the TX code will return the following json that includes a list of cities in that state as well as a summary of listing data for that state.
+A call to http://www.virtual-address.space/api/states/<state_code> will return the data for the specified state. The stateid is a two letter abbreviated code which is unique to the state. For instance, the code for Texas is TX. A GET request with the TX code will return the following json that includes a list of cities in that state as well as a summary of listing data for that state.
 
 {
   "cities": {
@@ -812,7 +812,7 @@ A sample single state call to http://www.virtual-address.space/api/neighborhood 
 
 ## Pick A Specific Neighborhood 
 
-http://www.virtual-address.space/api/neighborhood/<1394>
+http://www.virtual-address.space/api/neighborhoods/<nID>
 
 + Parameters
     + nID(required, integer) - ID number of the neighborhood
