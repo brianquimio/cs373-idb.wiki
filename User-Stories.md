@@ -41,7 +41,7 @@
 * Story Points:  2
 * Description: Provide a way to run the unit tests with a button in the about page. 
 * Assumptions: This shouldn't take long. The issue here is making sure the tests all pass. 
-* Actual Time: TODO
+* Actual Time: NaN
 
 **7. Links from models to models**
 * Estimated Time: 3 hrs
@@ -51,11 +51,11 @@
 * Actual Time: 3 hrs
 
 **8. Get the API working**
-* Estimated Time: TODO
-* Story Points: TODO
-* Description: TODO
-* Assumptions: TODO
-* Actual Time: TODO
+* Estimated Time: 20
+* Story Points: 4
+* Description: Fix errors preventing models from being created successfully, and ensure the scraped data from Trulia are in the correct format for our DB.
+* Assumptions: We needed to fix the existing framework that we started on in Phase II
+* Actual Time: 30
 
 **9. Routing**
 * Estimated Time: 2 hrs
