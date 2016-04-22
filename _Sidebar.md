@@ -26,3 +26,4 @@
     * [Next Steps](https://github.com/brianquimio/cs373-idb/wiki/Angular-Design#next-steps)
 10. [User Stories](https://github.com/brianquimio/cs373-idb/wiki/User-Stories)
 11. [Search](https://github.com/brianquimio/cs373-idb/wiki/Search)
+12. [Phase 3](https://github.com/brianquimio/cs373-idb/wiki/Phase-3-and-Final-Reflection)
