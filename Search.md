@@ -7,7 +7,7 @@ We created 2 dictionaries, an OR dict and an AND dict, that is used to store our
 ##How it Works
 When the search button is pressed, we call an HTTP GET to obtain the neighborhoods data set. We then iterate over every neighborhood object, obtaining the neighborhood name, city ID, and state code. Given the city ID and state code we use our hash table to obtain the city name and state name. With these 3 names (state, city, and neighborhood) we compare it to the search query for any matches. If there is any match we add the result name and the result id to the OR dict It is also added to the set to ensure that there are no duplicates. After iterating over all the neighborhood objects, we should have every OR result in our OR dict.
 
-To generate the AND results, we iterate over our OR dict and compare the values to our search query. If every value in the search query matches the values in the OR dict, we add the result to our AND dict and to our set. 
+To generate the AND results, we iterate over our OR dict and compare the values to our search query. We iterate over the OR dict because we know that the AND results are a subset of the OR results. If every value in the search query matches the values in the OR dict, we add the result to our AND dict and to our set. 
 
 ##Capabilities
 * Input is delimited with spaces and/or commas
